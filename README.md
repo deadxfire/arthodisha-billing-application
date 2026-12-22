@@ -1,9 +1,21 @@
+![ArthoDisha Banner](assets/arthodisha-banner.png)
+
 # ArthoDisha — Enterprise Billing, Inventory & GST ERP
 
 > **Smart Billing. Complete Control.**  
 > Developed by **Arindam Makar** ([@deadxfire](https://github.com/deadxfire))
 
 **ArthoDisha** is a fast, 100% keyboard-driven native Windows desktop billing, inventory, GST compliance, and accounting application built for retail shops, supermarkets/shopping malls, wholesalers, and pharmacies/medical stores.
+
+---
+
+## Buy Full Version / Commercial License
+
+ArthoDisha includes a built-in **15-day automatic offline trial** (`100%` offline `.hxlic` license activation — no internet needed for daily billing).
+
+To purchase the **Full Version / Lifetime License** for your business computer(s):
+- **Email:** `arindammakar95@gmail.com`
+- Open **Licensing** in ArthoDisha, copy your **Device ID**, and send it to **`arindammakar95@gmail.com`** to receive your machine-bound `.hxlic` activation file.
 
 ---
 
@@ -14,7 +26,7 @@
 - **Tax Pricing Modes:** Supports both **With GST (Inclusive Back-Calculation)** and **Without GST (Exclusive Add-On)** pricing.
 - **Complete GST Calculation & Compliance:**
   - Automatic intra-state (**CGST + SGST**) and inter-state (**IGST**) breakdown based on state codes and **HSN/SAC** codes.
-  - **GST Compliance & Returns Module:** Generate **GSTR-1**, **GSTR-3B**, **HSN Summary**, GSTIN verification, E-Invoice / E-Way Bill readiness above configurable threshold amounts.
+  - **GST Compliance & Returns Module:** Generate **GSTR-1**, **GSTR-3B**, **HSN Summary**, GSTIN verification, and E-Way Bill / E-Invoice readiness above configurable threshold amounts.
 - **Multi-Mode Retail / POS / Pharmacy Ready:**
   - **General Retail / Wholesale**
   - **Shopping Mall / Supermarket POS** (Hold Cart, Recall Held Carts, Quotations, Cashier POS Shift & Z-Report, Cash Drawer trigger, weighing-scale barcodes)
@@ -38,7 +50,7 @@
 - **Sales Returns & Credit Notes (`Ctrl+R`):** Restores stock accurately and tracks credit notes, voided bills, and customer balance adjustments cleanly.
 
 ### 4. Security, Encryption, Backup & Offline Licensing
-- **AES-256 Machine-Locked Encrypted SQLite Vault (WAL):** Local business data is encrypted for the host machine; backups (`.hxbak`) support verified restore on the same machine or authorized recovery across computers.
+- **AES-256 Machine-Locked Encrypted SQLite Vault (WAL):** Local business data is encrypted for the host machine; verified backups (`.hxbak`) support restore on the same machine or authorized recovery across computers.
 - **Role-Based Access Control & Audit Trail:** Granular permissions across Admin, Manager, Billing Operator, Inventory Operator, Accountant, and custom roles with full audit logging (invoices, edits, voids, price/discount overrides, stock adjustments, settings, logins).
 - **Local & Google Drive Cloud Backups:** Manual, startup, daily, and weekly automated SQLite-safe backups (`.hxbak`) plus Google Drive OAuth sync.
 - **100% Offline Licensing:** Built-in 15-day automatic trial and signed offline `.hxlic` activation file support with zero internet dependency for daily operations.
@@ -81,26 +93,11 @@ ArthoDisha is engineered so operators can work top-to-bottom without touching th
 
 ---
 
-## Application Updates (via GitHub Releases)
+## Application Updates & Release Policy
 
-ArthoDisha checks this GitHub repository's **Releases** for newer versions — no external auto-updater background daemon is installed:
-
-1. **Automatic Startup Check:** When enabled in **Settings → Behaviour & Updates → Automatically check for updates in the background**, ArthoDisha queries the GitHub Releases API (`releases/latest`, or `/releases` when the **Beta** channel is selected) after launch.
-2. **Manual Check Anytime:** Go to **Keyboard & About → Check for Updates (GitHub)** in the top menu bar, or open **Settings → Behaviour & Updates → Check for Updates Now**.
-3. **Browser Download & Manual Installation:**
-   - When a newer release version is published on GitHub, ArthoDisha **automatically opens your default web browser** to start downloading the Setup installer (`ArthoDisha-Setup-*.exe`) and shows a notification dialog.
-   - Once the download finishes in your browser:
-     1. **Close ArthoDisha** (the installer will also close a running instance if needed).
-     2. **Run the downloaded `ArthoDisha-Setup-*.exe` manually** to complete the upgrade.
-   - Your existing **database, backups, license files, and settings are automatically preserved** during upgrades.
-
----
-
-## Publishing a Release (Maintainer Guide)
-
-To push an update so existing ArthoDisha installations detect and download it:
-
-1. Increment `<Version>`, `<AssemblyVersion>`, `<FileVersion>`, and `<InformationalVersion>` in `Directory.Build.props` (and update `#define MyAppVersion` in `installer/ArthoDisha.iss`).
-2. Build the installer (`ArthoDisha-Setup-<version>.exe`).
-3. Create a GitHub Release on `deadxfire/arthodisha-billing-application` with tag `v<version>` (for example, `v1.0.1`) and attach `ArthoDisha-Setup-<version>.exe` as a release asset.
-4. Existing ArthoDisha users with internet access will detect `v<version>`, open their browser to download the `.exe` setup directly, and install it manually.
+- GitHub Releases on `deadxfire/arthodisha-billing-application` publish **release version & changelog notes only** (direct installer executables are not distributed publicly).
+- When a newer version is released on GitHub, **ArthoDisha** notifies you inside the application with:
+  - The full **Changelog** for the new version
+  - Direct update request contact details: **Email `arindammakar1@gmail.com`** or **Phone `9547219563`**
+- You can click **Do Not Show Until Next Update** to hide the startup notice until an even newer version arrives. Once you install the updated version, the notice will stop showing automatically.
+- You can manually check at any time via **Keyboard & About → Check for Updates (GitHub)** or **Settings → Behaviour & Updates → Check for Updates Now**.
